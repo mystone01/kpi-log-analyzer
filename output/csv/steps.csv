@@ -1,0 +1,261 @@
+﻿kpi,run,actor,step,seconds
+kpi1,1,main,1/4 준비,4.204
+kpi1,1,main,2/4 기준점 도달,0.01
+kpi1,1,main,3/4 목표위치 이동 개시,7.909
+kpi1,1,main,4/4 목표위치 도달,0.006
+kpi1,2,main,1/4 준비,2.695
+kpi1,2,main,2/4 기준점 도달,0.005
+kpi1,2,main,3/4 목표위치 이동 개시,7.959
+kpi1,2,main,4/4 목표위치 도달,0.004
+kpi1,3,main,1/4 준비,2.756
+kpi1,3,main,2/4 기준점 도달,0.004
+kpi1,3,main,3/4 목표위치 이동 개시,7.81
+kpi1,3,main,4/4 목표위치 도달,0.005
+kpi1,4,main,1/4 준비,2.697
+kpi1,4,main,2/4 기준점 도달,0.005
+kpi1,4,main,3/4 목표위치 이동 개시,7.86
+kpi1,4,main,4/4 목표위치 도달,0.003
+kpi1,5,main,1/4 준비,2.653
+kpi1,5,main,2/4 기준점 도달,0.007
+kpi1,5,main,3/4 목표위치 이동 개시,7.909
+kpi1,5,main,4/4 목표위치 도달,0.006
+kpi2,2,main,1/8 준비,2.849
+kpi2,2,main,2/8 홈 복귀 완료,0.004
+kpi2,2,main,3/8 준비,7.811
+kpi2,2,main,4/8 준비,1.972
+kpi2,2,main,5/8 준비,0.5
+kpi2,2,main,6/8 벨트 50 mm 전진 개시,4.572
+kpi2,2,main,7/8 벨트 전진 종료,0.06
+kpi2,2,main,8/8 로봇·클램프 홈 복귀,43.654
+kpi2,3,main,1/8 준비,2.862
+kpi2,3,main,2/8 홈 복귀 완료,0.004
+kpi2,3,main,3/8 준비,7.859
+kpi2,3,main,4/8 준비,2.014
+kpi2,3,main,5/8 준비,0.5
+kpi2,3,main,6/8 벨트 50 mm 전진 개시,4.538
+kpi2,3,main,7/8 벨트 전진 종료,0.076
+kpi2,3,main,8/8 로봇·클램프 홈 복귀,24.123
+kpi2,4,main,1/8 준비,2.795
+kpi2,4,main,2/8 홈 복귀 완료,0.004
+kpi2,4,main,3/8 준비,7.715
+kpi2,4,main,4/8 준비,1.965
+kpi2,4,main,5/8 준비,0.501
+kpi2,4,main,6/8 벨트 50 mm 전진 개시,4.56
+kpi2,4,main,7/8 벨트 전진 종료,0.056
+kpi2,4,main,8/8 로봇·클램프 홈 복귀,44.998
+kpi2,5,main,1/8 준비,2.851
+kpi2,5,main,2/8 홈 복귀 완료,0.005
+kpi2,5,main,3/8 준비,7.809
+kpi2,5,main,4/8 준비,1.982
+kpi2,5,main,5/8 준비,0.5
+kpi2,5,main,6/8 벨트 50 mm 전진 개시,4.495
+kpi2,5,main,7/8 벨트 전진 종료,0.056
+kpi2,5,main,8/8 로봇·클램프 홈 복귀,49.84
+kpi2,6,main,1/8 준비,2.849
+kpi2,6,main,2/8 홈 복귀 완료,0.004
+kpi2,6,main,3/8 준비,7.81
+kpi2,6,main,4/8 준비,1.935
+kpi2,6,main,5/8 준비,0.5
+kpi2,6,main,6/8 벨트 50 mm 전진 개시,4.537
+kpi2,6,main,7/8 벨트 전진 종료,0.072
+kpi2,6,main,8/8 로봇·클램프 홈 복귀,85.868
+kpi3,1,main,"1/4 절단 전 지방 1개, 총 6748.68 px² 기억",0.008
+kpi3,1,main,2/4 자동 절단 시퀀스 실행,53.746
+kpi3,1,main,3/4 일시정지,248.033
+kpi3,1,main,4/4 구멍 861 px² 측정,0.0
+kpi3,2,main,"1/4 절단 전 지방 1개, 총 7067.01 px² 기억",0.006
+kpi3,2,main,2/4 자동 절단 시퀀스 실행,53.15
+kpi3,2,main,3/4 일시정지,152.868
+kpi3,2,main,4/4 구멍 7191 px² 측정,0.0
+kpi3,3,main,"1/4 절단 전 지방 1개, 총 6763.38 px² 기억",0.005
+kpi3,3,main,2/4 자동 절단 시퀀스 실행,51.353
+kpi3,3,main,3/4 일시정지,265.895
+kpi3,3,main,4/4 구멍 5953 px² 측정,0.0
+kpi3,4,main,"1/4 절단 전 지방 1개, 총 7965.31 px² 기억",0.005
+kpi3,4,main,2/4 자동 절단 시퀀스 실행,54.813
+kpi3,4,main,3/4 일시정지,87.401
+kpi3,4,main,4/4 구멍 7625 px² 측정,0.0
+kpi3,5,main,"1/4 절단 전 지방 1개, 총 6031.86 px² 기억",0.005
+kpi3,5,main,2/4 자동 절단 시퀀스 실행,48.15
+kpi3,5,main,3/4 일시정지,38.352
+kpi3,5,main,4/4 구멍 6118 px² 측정,0.0
+kpi4,1,main,"1/4 절단 전 지방 1개, 총 6748.68 px² 기억",0.008
+kpi4,1,main,2/4 자동 절단 시퀀스 실행,53.746
+kpi4,1,main,3/4 일시정지,248.033
+kpi4,1,main,4/4 구멍 861 px² 측정,0.0
+kpi4,2,main,"1/4 절단 전 지방 1개, 총 7067.01 px² 기억",0.006
+kpi4,2,main,2/4 자동 절단 시퀀스 실행,53.15
+kpi4,2,main,3/4 일시정지,152.868
+kpi4,2,main,4/4 구멍 7191 px² 측정,0.0
+kpi4,3,main,"1/4 절단 전 지방 1개, 총 6763.38 px² 기억",0.005
+kpi4,3,main,2/4 자동 절단 시퀀스 실행,51.353
+kpi4,3,main,3/4 일시정지,265.895
+kpi4,3,main,4/4 구멍 5953 px² 측정,0.001
+kpi4,4,main,"1/4 절단 전 지방 1개, 총 7965.31 px² 기억",0.005
+kpi4,4,main,2/4 자동 절단 시퀀스 실행,54.813
+kpi4,4,main,3/4 일시정지,87.401
+kpi4,4,main,4/4 구멍 7625 px² 측정,0.0
+kpi4,5,main,"1/4 절단 전 지방 1개, 총 6031.86 px² 기억",0.005
+kpi4,5,main,2/4 자동 절단 시퀀스 실행,48.15
+kpi4,5,main,3/4 일시정지,38.352
+kpi4,5,main,4/4 구멍 6118 px² 측정,0.0
+kpi5,1,main,시퀀스 시작,0.009
+kpi5,1,main,1/8 카메라 변환 캡처 완료,0.001
+kpi5,1,main,2/8 비전 윤곽 수신,0.277
+kpi5,1,main,3/8 trajectory build 완료,0.0
+kpi5,1,main,4/8 SWC home all,3.146
+kpi5,1,main,5/8 SWC goto B=277 L=33 R=35 mm.,8.159
+kpi5,1,main,6/8 벨트 사전이동,0.857
+kpi5,1,main,7/8 positioning,4.703
+kpi5,1,main,8/8 RT 절단 실행,22.2
+kpi5,1,main,절단 완료·복귀,3.495
+kpi5,1,main,종료 캡처 후 핸드오프 대기,14.582
+kpi5,1,파지배치,GO_ABOVE_MEAT,1.266
+kpi5,1,파지배치,APPROACH_TO_MEAT,2.131
+kpi5,1,파지배치,PICK_MEAT,3.058
+kpi5,1,파지배치,UP_WITH_MEAT,0.5
+kpi5,1,파지배치,GO_TRAY_LOC,0.009
+kpi5,1,파지배치,WAIT_TRAY_LOC,2.243
+kpi5,1,파지배치,FIND_TRAY,0.044
+kpi5,1,파지배치,GO_ABOVE_TRAY,0.925
+kpi5,1,파지배치,APPROACH_TO_TRAY,0.954
+kpi5,1,파지배치,PLACE_MEAT_IN_TRAY,4.272
+kpi5,1,파지배치,UP_FOR_TRAY,2.016
+kpi5,1,파지배치,HOME,1.011
+kpi5,1,파지배치,WAIT_HOME,0.409
+kpi5,2,main,시퀀스 시작,0.007
+kpi5,2,main,1/8 카메라 변환 캡처 완료,0.0
+kpi5,2,main,2/8 비전 윤곽 수신,0.274
+kpi5,2,main,3/8 trajectory build 완료,0.0
+kpi5,2,main,4/8 SWC home all,2.95
+kpi5,2,main,5/8 SWC goto B=277 L=33 R=35 mm.,8.361
+kpi5,2,main,6/8 벨트 사전이동,1.008
+kpi5,2,main,7/8 positioning,4.791
+kpi5,2,main,8/8 RT 절단 실행,22.4
+kpi5,2,main,절단 완료·복귀,3.505
+kpi5,2,main,종료 캡처 후 핸드오프 대기,14.79
+kpi5,2,파지배치,GO_ABOVE_MEAT,1.271
+kpi5,2,파지배치,APPROACH_TO_MEAT,2.091
+kpi5,2,파지배치,PICK_MEAT,2.742
+kpi5,2,파지배치,UP_WITH_MEAT,0.497
+kpi5,2,파지배치,GO_TRAY_LOC,0.009
+kpi5,2,파지배치,WAIT_TRAY_LOC,1.901
+kpi5,2,파지배치,FIND_TRAY,0.039
+kpi5,2,파지배치,GO_ABOVE_TRAY,0.913
+kpi5,2,파지배치,APPROACH_TO_TRAY,0.969
+kpi5,2,파지배치,PLACE_MEAT_IN_TRAY,3.951
+kpi5,2,파지배치,UP_FOR_TRAY,2.025
+kpi5,2,파지배치,HOME,1.014
+kpi5,2,파지배치,WAIT_HOME,0.404
+kpi5,3,main,시퀀스 시작,0.007
+kpi5,3,main,1/8 카메라 변환 캡처 완료,0.0
+kpi5,3,main,2/8 비전 윤곽 수신,0.305
+kpi5,3,main,3/8 trajectory build 완료,0.0
+kpi5,3,main,4/8 SWC home all,2.956
+kpi5,3,main,5/8 SWC goto B=277 L=33 R=35 mm.,7.81
+kpi5,3,main,6/8 벨트 사전이동,1.518
+kpi5,3,main,7/8 positioning,5.021
+kpi5,3,main,8/8 RT 절단 실행,22.101
+kpi5,3,main,절단 완료·복귀,3.515
+kpi5,3,main,종료 캡처 후 핸드오프 대기,14.954
+kpi5,3,파지배치,GO_ABOVE_MEAT,1.265
+kpi5,3,파지배치,APPROACH_TO_MEAT,2.006
+kpi5,3,파지배치,PICK_MEAT,2.476
+kpi5,3,파지배치,UP_WITH_MEAT,0.508
+kpi5,3,파지배치,GO_TRAY_LOC,0.01
+kpi5,3,파지배치,WAIT_TRAY_LOC,1.897
+kpi5,3,파지배치,FIND_TRAY,0.031
+kpi5,3,파지배치,GO_ABOVE_TRAY,0.929
+kpi5,3,파지배치,APPROACH_TO_TRAY,0.951
+kpi5,3,파지배치,PLACE_MEAT_IN_TRAY,3.686
+kpi5,3,파지배치,UP_FOR_TRAY,2.014
+kpi5,3,파지배치,HOME,1.012
+kpi5,3,파지배치,WAIT_HOME,0.408
+kpi5,4,main,시퀀스 시작,0.01
+kpi5,4,main,1/8 카메라 변환 캡처 완료,0.001
+kpi5,4,main,2/8 비전 윤곽 수신,0.233
+kpi5,4,main,3/8 trajectory build 완료,0.0
+kpi5,4,main,4/8 SWC home all,2.953
+kpi5,4,main,5/8 SWC goto B=277 L=33 R=35 mm.,7.81
+kpi5,4,main,6/8 벨트 사전이동,1.495
+kpi5,4,main,7/8 positioning,4.76
+kpi5,4,main,8/8 RT 절단 실행,17.911
+kpi5,4,main,절단 완료·복귀,3.544
+kpi5,4,main,종료 캡처 후 핸드오프 대기,15.176
+kpi5,4,파지배치,GO_ABOVE_MEAT,1.263
+kpi5,4,파지배치,APPROACH_TO_MEAT,2.083
+kpi5,4,파지배치,PICK_MEAT,2.656
+kpi5,4,파지배치,UP_WITH_MEAT,0.499
+kpi5,4,파지배치,GO_TRAY_LOC,0.012
+kpi5,4,파지배치,WAIT_TRAY_LOC,1.91
+kpi5,4,파지배치,FIND_TRAY,0.039
+kpi5,4,파지배치,GO_ABOVE_TRAY,0.921
+kpi5,4,파지배치,APPROACH_TO_TRAY,0.963
+kpi5,4,파지배치,PLACE_MEAT_IN_TRAY,3.868
+kpi5,4,파지배치,UP_FOR_TRAY,2.027
+kpi5,4,파지배치,HOME,1.013
+kpi5,4,파지배치,WAIT_HOME,0.413
+kpi5,5,main,시퀀스 시작,0.006
+kpi5,5,main,1/8 카메라 변환 캡처 완료,0.0
+kpi5,5,main,2/8 비전 윤곽 수신,0.233
+kpi5,5,main,3/8 trajectory build 완료,0.0
+kpi5,5,main,4/8 SWC home all,2.953
+kpi5,5,main,5/8 SWC goto B=277 L=33 R=35 mm.,7.859
+kpi5,5,main,6/8 벨트 사전이동,1.585
+kpi5,5,main,7/8 positioning,4.647
+kpi5,5,main,8/8 RT 절단 실행,21.9
+kpi5,5,main,절단 완료·복귀,3.505
+kpi5,5,main,종료 캡처 후 핸드오프 대기,14.997
+kpi5,5,파지배치,GO_ABOVE_MEAT,1.259
+kpi5,5,파지배치,APPROACH_TO_MEAT,1.976
+kpi5,5,파지배치,PICK_MEAT,3.005
+kpi5,5,파지배치,UP_WITH_MEAT,0.498
+kpi5,5,파지배치,GO_TRAY_LOC,0.01
+kpi5,5,파지배치,WAIT_TRAY_LOC,1.902
+kpi5,5,파지배치,FIND_TRAY,0.042
+kpi5,5,파지배치,GO_ABOVE_TRAY,0.972
+kpi5,5,파지배치,APPROACH_TO_TRAY,0.949
+kpi5,5,파지배치,PLACE_MEAT_IN_TRAY,4.215
+kpi5,5,파지배치,UP_FOR_TRAY,2.039
+kpi5,5,파지배치,HOME,1.015
+kpi5,5,파지배치,WAIT_HOME,0.404
+kpi6,1,main,1/8 준비,1.012
+kpi6,1,main,2/8 복귀 완료,7.374
+kpi6,1,main,3/8 등심 파지 완료,0.01
+kpi6,1,main,4/8 용기 위치(j_tray_loc)로 이동,3.565
+kpi6,1,main,5/8 용기 검출 완료,4.366
+kpi6,1,main,6/8 용기에 등심 적재 완료,0.514
+kpi6,1,main,7/8 용기 근접 자세로 복귀,0.911
+kpi6,1,main,8/8 촬영,0.314
+kpi6,2,main,1/8 준비,1.014
+kpi6,2,main,2/8 복귀 완료,7.368
+kpi6,2,main,3/8 등심 파지 완료,0.006
+kpi6,2,main,4/8 용기 위치(j_tray_loc)로 이동,3.51
+kpi6,2,main,5/8 용기 검출 완료,4.335
+kpi6,2,main,6/8 용기에 등심 적재 완료,0.512
+kpi6,2,main,7/8 용기 근접 자세로 복귀,0.909
+kpi6,2,main,8/8 촬영,0.311
+kpi6,3,main,1/8 준비,1.011
+kpi6,3,main,2/8 복귀 완료,7.588
+kpi6,3,main,3/8 등심 파지 완료,0.005
+kpi6,3,main,4/8 용기 위치(j_tray_loc)로 이동,3.488
+kpi6,3,main,5/8 용기 검출 완료,4.482
+kpi6,3,main,6/8 용기에 등심 적재 완료,0.515
+kpi6,3,main,7/8 용기 근접 자세로 복귀,0.915
+kpi6,3,main,8/8 촬영,0.319
+kpi6,4,main,1/8 준비,1.014
+kpi6,4,main,2/8 복귀 완료,7.178
+kpi6,4,main,3/8 등심 파지 완료,0.006
+kpi6,4,main,4/8 용기 위치(j_tray_loc)로 이동,3.452
+kpi6,4,main,5/8 용기 검출 완료,4.307
+kpi6,4,main,6/8 용기에 등심 적재 완료,0.507
+kpi6,4,main,7/8 용기 근접 자세로 복귀,0.909
+kpi6,4,main,8/8 촬영,0.307
+kpi6,5,main,1/8 준비,1.017
+kpi6,5,main,2/8 복귀 완료,7.185
+kpi6,5,main,3/8 등심 파지 완료,0.009
+kpi6,5,main,4/8 용기 위치(j_tray_loc)로 이동,3.473
+kpi6,5,main,5/8 용기 검출 완료,4.373
+kpi6,5,main,6/8 용기에 등심 적재 완료,0.508
+kpi6,5,main,7/8 용기 근접 자세로 복귀,0.907
+kpi6,5,main,8/8 촬영,0.317
